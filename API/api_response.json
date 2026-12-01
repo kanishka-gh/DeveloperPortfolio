@@ -1,0 +1,13 @@
+{
+    "id": 101,
+    "developer": "Kanishka",
+    "github": "kanishka-gh",
+    "skills": [
+        "Linux",
+        "Bash",
+        "Git",
+        "Python",
+        "REST API"
+    ],
+    "status": "200 OK"
+}
